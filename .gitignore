@@ -1,0 +1,22 @@
+# Terraform
+*.tfstate
+*.tfstate.backup
+*.zip
+*.plan
+*.tfplan
+.terraform/
+.terraform.lock.hcl
+ 
+# Local deployment info
+deployment_info.txt
+ 
+# Python
+__pycache__/
+*.pyc
+ 
+# OS / Editor files
+.DS_Store
+Thumbs.db
+ 
+# Shell script backups
+*.bak
